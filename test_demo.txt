@@ -1,0 +1,45 @@
+FISHING APP DEMO SCRIPT
+========================
+
+This file contains example inputs to test the fishing app functionality.
+
+Example Test Session:
+1. Add Trip
+   - Date: 05-15-2024
+   - Location: Local Pond
+   - Weather: Sunny, light breeze, 75°F
+   - Fish 1: Largemouth Bass, 3.5 lbs, Plastic worm
+   - Fish 2: Bluegill, 0.8 lbs, Live worm
+   - No more fish
+
+2. Add Trip
+   - Date: 05-20-2024
+   - Location: Baumann Lake
+   - Weather: Cloudy, light rain, 68°F
+   - Fish 1: Rainbow Trout, 2.1 lbs, Spinner
+   - No more fish
+
+3. Add Trip
+   - Date: 05-25-2024
+   - Location: Lake Michigan
+   - Weather: Partly cloudy, calm, 72°F
+   - No fish caught
+
+4. View All Trips
+   - Should show all 3 trips with details
+
+5. Show Statistics
+   - Should show:
+     * Total trips: 3
+     * Total fish: 3
+     * Biggest fish: Largemouth Bass (3.5 lbs)
+     * Most used lure: Plastic worm (1 time)
+     * Average weight: 2.13 lbs
+
+6. Exit
+   - Should save data and exit
+
+Expected Output Files:
+- fishing_data.txt (created automatically)
+
+Test this sequence to verify all functionality works correctly! 
